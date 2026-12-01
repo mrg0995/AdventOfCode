@@ -29,9 +29,9 @@ Este espacio recopila mi código diario para resolver los puzles de lógica y pr
 
 | **2020** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2021** | ⭐️ 0 / 50 | 🟡 En Progreso |
+| **2021** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2022** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
+| **2022** | ⭐️ 0 / 50 | 🟡 En Progreso |
 
 | **2023** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
 
