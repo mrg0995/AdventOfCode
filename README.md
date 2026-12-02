@@ -37,9 +37,9 @@ Este espacio recopila mi código diario para resolver los puzles de lógica y pr
 
 | **2024** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
 
-| **2025** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
+| **2025** | ⭐️ 0 / 24 | 🔴 Sin Comenzar |
 
-| **2026** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
+| **2026** | ⭐️ 0 / -- | 🔴 Sin Comenzar |
 
 ---
 
