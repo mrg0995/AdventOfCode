@@ -35,11 +35,11 @@ Este espacio recopila mi código diario para resolver los puzles de lógica y pr
 
 | **2023** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2024** | ⭐️ 0 / 50 | 🟡 En Progreso |
+| **2024** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2025** | ⭐️ 0 / 24 | 🔴 Sin Comenzar |
+| **2025** | ⭐️ 24 / 24 | 🟢 Completado |
 
-| **2026** | ⭐️ 0 / -- | 🔴 Sin Comenzar |
+| **2026** | ⭐️ 6 / 24 | 🟡 En Progreso |
 
 ---
 
