@@ -33,9 +33,9 @@ Este espacio recopila mi código diario para resolver los puzles de lógica y pr
 
 | **2022** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2023** | ⭐️ 0 / 50 | 🟡 En Progreso |
+| **2023** | ⭐️ 50 / 50 | 🟢 Completado |
 
-| **2024** | ⭐️ 0 / 50 | 🔴 Sin Comenzar |
+| **2024** | ⭐️ 0 / 50 | 🟡 En Progreso |
 
 | **2025** | ⭐️ 0 / 24 | 🔴 Sin Comenzar |
 
