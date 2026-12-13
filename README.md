@@ -39,7 +39,7 @@ Este espacio recopila mi código diario para resolver los puzles de lógica y pr
 
 | **2025** | ⭐️ 24 / 24 | 🟢 Completado |
 
-| **2026** | ⭐️ 20 / 24 | 🟡 En Progreso |
+| **2026** | ⭐️ 24 / 24 | 🟢 Completado |
 
 ---
 
